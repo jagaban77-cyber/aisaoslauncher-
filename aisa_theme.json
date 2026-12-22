@@ -1,0 +1,10 @@
+{
+  "stylePreset": "ios_glass_grid",
+  "grid": {
+    "columns": 4,
+    "fontSizeSp": 12,
+    "showLabels": true
+  },
+  "customIcons": {},
+  "customLabels": {}
+}
